@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001421794C7F21BF22A2D40B /* DoseStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A98F92F95CEC405113CDBF8 /* DoseStatus.swift */; };
+		00CEC83B4F8498674105E049 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4AAF7C9F3B3FAA09653892C /* AppDelegate.swift */; };
+		0489C61D0DC848A129B79187 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D946CEFDE4D1081F59B818 /* SettingsView.swift */; };
+		04F22ECB85DD5EF544451AC7 /* Medication.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90391AF8906CE89CBD80C45 /* Medication.swift */; };
+		39ADAB34213F547B944A111C /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCB10F9475DA4CB4613DA000 /* HealthKitService.swift */; };
+		3D20C9A9292F3FB4C50A6153 /* MoaLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A1AA3FB71DF4D1F9A7D5FE /* MoaLogApp.swift */; };
+		3E601BA43125C46BA3D65098 /* PainEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87610A7FED9415C28954AD2C /* PainEntry.swift */; };
+		45A07C9E3F862030DE766A51 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F23E134AC9FAD4DC42558F2 /* MainTabView.swift */; };
+		5DC3E95B390EE3B3D65E116D /* DoseActionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 282125A7749F5CB5691E112E /* DoseActionView.swift */; };
+		64F391B3F8F0E22DD3D02304 /* DoseSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E2FE833B300D04459E8913 /* DoseSchedule.swift */; };
+		92AC04A69640E8C9CF136422 /* LogPainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F608F5D79BACC184D2E54E4A /* LogPainView.swift */; };
+		9A26B36CBC519939C3C0ACCB /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CDAE45F0E991F1322733B13 /* HistoryView.swift */; };
+		9A59D2216FD0AFF1F9597D8B /* PainType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BCEF8EAC12D6162D4777AFE /* PainType.swift */; };
+		A6581C4172710A407D46761B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE89201A1224BA5377D35B6C /* Assets.xcassets */; };
+		AAC4FA427CDA358A7BF88B71 /* MoodEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF93DE3C8395B026178F7481 /* MoodEntry.swift */; };
+		AF05CA0F6960FF741166A622 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F980C51E81991A2B960CC881 /* NotificationService.swift */; };
+		C77C00D18448C0A75ED03923 /* MedicationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B14FA0E1892E518AEEF3CE /* MedicationListView.swift */; };
+		C8E813D2DA4AB9694348176E /* DoseLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 617CAFB74EEEF440CF94ABC9 /* DoseLog.swift */; };
+		DC0DAFD975668AFF0DA96C63 /* LogMoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D67AA6261D70F573F7B611A /* LogMoodView.swift */; };
+		E85DF044B456FA72947376E0 /* DateHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA14160DD74337395D1061FC /* DateHelpers.swift */; };
+		F8B846736B7935EA504C4270 /* AddMedicationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD686CDE09DEE709E77A7886 /* AddMedicationView.swift */; };
+		FB5846228940876965178094 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C79724F1392B2A02FBFE8F5 /* TodayView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		13B14FA0E1892E518AEEF3CE /* MedicationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationListView.swift; sourceTree = "<group>"; };
+		1CDAE45F0E991F1322733B13 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		1F23E134AC9FAD4DC42558F2 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		282125A7749F5CB5691E112E /* DoseActionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoseActionView.swift; sourceTree = "<group>"; };
+		2A98F92F95CEC405113CDBF8 /* DoseStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoseStatus.swift; sourceTree = "<group>"; };
+		3D67AA6261D70F573F7B611A /* LogMoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogMoodView.swift; sourceTree = "<group>"; };
+		56A1AA3FB71DF4D1F9A7D5FE /* MoaLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoaLogApp.swift; sourceTree = "<group>"; };
+		5BCEF8EAC12D6162D4777AFE /* PainType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PainType.swift; sourceTree = "<group>"; };
+		617CAFB74EEEF440CF94ABC9 /* DoseLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoseLog.swift; sourceTree = "<group>"; };
+		78D946CEFDE4D1081F59B818 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7C79724F1392B2A02FBFE8F5 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		80D4CF271294259F578E189C /* MoaLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoaLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		87610A7FED9415C28954AD2C /* PainEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PainEntry.swift; sourceTree = "<group>"; };
+		BD686CDE09DEE709E77A7886 /* AddMedicationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMedicationView.swift; sourceTree = "<group>"; };
+		C4E2FE833B300D04459E8913 /* DoseSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoseSchedule.swift; sourceTree = "<group>"; };
+		C90391AF8906CE89CBD80C45 /* Medication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Medication.swift; sourceTree = "<group>"; };
+		D4AAF7C9F3B3FAA09653892C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		EA14160DD74337395D1061FC /* DateHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateHelpers.swift; sourceTree = "<group>"; };
+		F608F5D79BACC184D2E54E4A /* LogPainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogPainView.swift; sourceTree = "<group>"; };
+		F980C51E81991A2B960CC881 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		FCB10F9475DA4CB4613DA000 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		FE89201A1224BA5377D35B6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF93DE3C8395B026178F7481 /* MoodEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodEntry.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0138D9A291DA480EFB2ECD8B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				617CAFB74EEEF440CF94ABC9 /* DoseLog.swift */,
+				C4E2FE833B300D04459E8913 /* DoseSchedule.swift */,
+				2A98F92F95CEC405113CDBF8 /* DoseStatus.swift */,
+				C90391AF8906CE89CBD80C45 /* Medication.swift */,
+				FF93DE3C8395B026178F7481 /* MoodEntry.swift */,
+				87610A7FED9415C28954AD2C /* PainEntry.swift */,
+				5BCEF8EAC12D6162D4777AFE /* PainType.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		18CBA92270D622A7DF0D6EFC /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				EA14160DD74337395D1061FC /* DateHelpers.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		23470B43361CA6139D218817 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				1CDAE45F0E991F1322733B13 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		391B14615F312EA6B538EB76 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D4AAF7C9F3B3FAA09653892C /* AppDelegate.swift */,
+				FCB10F9475DA4CB4613DA000 /* HealthKitService.swift */,
+				F980C51E81991A2B960CC881 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4F196942D48EDD67DDC89013 /* MoaLog */ = {
+			isa = PBXGroup;
+			children = (
+				FE89201A1224BA5377D35B6C /* Assets.xcassets */,
+				56A1AA3FB71DF4D1F9A7D5FE /* MoaLogApp.swift */,
+				0138D9A291DA480EFB2ECD8B /* Models */,
+				391B14615F312EA6B538EB76 /* Services */,
+				18CBA92270D622A7DF0D6EFC /* Utilities */,
+				9491C89EF37300B4FF7C97AE /* Views */,
+			);
+			path = MoaLog;
+			sourceTree = "<group>";
+		};
+		7A261385F4CBB6869B37E174 = {
+			isa = PBXGroup;
+			children = (
+				4F196942D48EDD67DDC89013 /* MoaLog */,
+				88B30A4C3F9F75E988B74D58 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		88B30A4C3F9F75E988B74D58 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				80D4CF271294259F578E189C /* MoaLog.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9035CE89DB8424140E60F74E /* Log */ = {
+			isa = PBXGroup;
+			children = (
+				3D67AA6261D70F573F7B611A /* LogMoodView.swift */,
+				F608F5D79BACC184D2E54E4A /* LogPainView.swift */,
+			);
+			path = Log;
+			sourceTree = "<group>";
+		};
+		9491C89EF37300B4FF7C97AE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1F23E134AC9FAD4DC42558F2 /* MainTabView.swift */,
+				23470B43361CA6139D218817 /* History */,
+				9035CE89DB8424140E60F74E /* Log */,
+				C913CAA08EB9FBB78E8EC5C8 /* Medications */,
+				9C25431399034AEA74CAF35C /* Settings */,
+				C4E83AD55F4006A6AE5A3D6B /* Today */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9C25431399034AEA74CAF35C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				78D946CEFDE4D1081F59B818 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		C4E83AD55F4006A6AE5A3D6B /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				7C79724F1392B2A02FBFE8F5 /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		C913CAA08EB9FBB78E8EC5C8 /* Medications */ = {
+			isa = PBXGroup;
+			children = (
+				BD686CDE09DEE709E77A7886 /* AddMedicationView.swift */,
+				282125A7749F5CB5691E112E /* DoseActionView.swift */,
+				13B14FA0E1892E518AEEF3CE /* MedicationListView.swift */,
+			);
+			path = Medications;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		64EC15215489F7986D0A0855 /* MoaLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5361B363C2792DBBB08CFAB6 /* Build configuration list for PBXNativeTarget "MoaLog" */;
+			buildPhases = (
+				2BC0FBBB7C60030B266AF888 /* Sources */,
+				2989A6BEBDC78BEEC1DBF866 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoaLog;
+			packageProductDependencies = (
+			);
+			productName = MoaLog;
+			productReference = 80D4CF271294259F578E189C /* MoaLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		34AD50F7B331CA42FFF463EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4981AD3CC1D0F73720942B4B /* Build configuration list for PBXProject "MoaLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7A261385F4CBB6869B37E174;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 88B30A4C3F9F75E988B74D58 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				64EC15215489F7986D0A0855 /* MoaLog */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2989A6BEBDC78BEEC1DBF866 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6581C4172710A407D46761B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2BC0FBBB7C60030B266AF888 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8B846736B7935EA504C4270 /* AddMedicationView.swift in Sources */,
+				00CEC83B4F8498674105E049 /* AppDelegate.swift in Sources */,
+				E85DF044B456FA72947376E0 /* DateHelpers.swift in Sources */,
+				5DC3E95B390EE3B3D65E116D /* DoseActionView.swift in Sources */,
+				C8E813D2DA4AB9694348176E /* DoseLog.swift in Sources */,
+				64F391B3F8F0E22DD3D02304 /* DoseSchedule.swift in Sources */,
+				001421794C7F21BF22A2D40B /* DoseStatus.swift in Sources */,
+				39ADAB34213F547B944A111C /* HealthKitService.swift in Sources */,
+				9A26B36CBC519939C3C0ACCB /* HistoryView.swift in Sources */,
+				DC0DAFD975668AFF0DA96C63 /* LogMoodView.swift in Sources */,
+				92AC04A69640E8C9CF136422 /* LogPainView.swift in Sources */,
+				45A07C9E3F862030DE766A51 /* MainTabView.swift in Sources */,
+				04F22ECB85DD5EF544451AC7 /* Medication.swift in Sources */,
+				C77C00D18448C0A75ED03923 /* MedicationListView.swift in Sources */,
+				3D20C9A9292F3FB4C50A6153 /* MoaLogApp.swift in Sources */,
+				AAC4FA427CDA358A7BF88B71 /* MoodEntry.swift in Sources */,
+				AF05CA0F6960FF741166A622 /* NotificationService.swift in Sources */,
+				3E601BA43125C46BA3D65098 /* PainEntry.swift in Sources */,
+				9A59D2216FD0AFF1F9597D8B /* PainType.swift in Sources */,
+				0489C61D0DC848A129B79187 /* SettingsView.swift in Sources */,
+				FB5846228940876965178094 /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		170817CA7E31E20C31FD3D7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A22B25A168B3A031A53AD5D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BA0EFF0832760117C2B81F00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = DBR986Q2W4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MoaLog;
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "MoaLog sends reminders when your medications are due.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moalog.MoaLog;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E8C6799391E3C767DE9F0D3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = DBR986Q2W4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MoaLog;
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "MoaLog sends reminders when your medications are due.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moalog.MoaLog;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4981AD3CC1D0F73720942B4B /* Build configuration list for PBXProject "MoaLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A22B25A168B3A031A53AD5D1 /* Debug */,
+				170817CA7E31E20C31FD3D7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5361B363C2792DBBB08CFAB6 /* Build configuration list for PBXNativeTarget "MoaLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0EFF0832760117C2B81F00 /* Debug */,
+				E8C6799391E3C767DE9F0D3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 34AD50F7B331CA42FFF463EA /* Project object */;
+}
